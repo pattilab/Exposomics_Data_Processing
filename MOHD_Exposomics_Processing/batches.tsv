@@ -1,0 +1,8 @@
+batch_name	skyline_results_file
+B1	B1_Pos_Quant.tsv
+B2	B2_Pos_Quant.tsv
+B3	B3_Pos_Quant.tsv
+B4	B4_Pos_Quant.tsv
+B5	B5_Pos_Quant.tsv
+B6	B6_Pos_Recal_Quant.tsv
+B7	B7_Pos_Recal_Quant.tsv

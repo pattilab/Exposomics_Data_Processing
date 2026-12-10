@@ -1,0 +1,8 @@
+parameter	value
+input_dir	./skyline_results
+output_dir	./batch_summary_results
+minimum_isotope_dot_product	0.8
+mass_error_ppm	10.0
+min_peak_height	5000
+blank_factor	10
+pick_best_precursor	TRUE
