@@ -1,0 +1,17 @@
+molecule_list_name	pick_best_precursor	MSI Level
+CalMix1	TRUE	1
+CalMix2	TRUE	1
+CalMix3	TRUE	1
+CalMix4	TRUE	1
+CalMix5	TRUE	1
+CalMix6	TRUE	1
+MSDIAL_Pos_IDs	FALSE	2
+Pesticide01	TRUE	1
+Pesticide02	TRUE	1
+Pesticide03	TRUE	1
+Pesticide04	TRUE	1
+Pesticide05	TRUE	1
+Pesticide06	TRUE	1
+Pesticide07	TRUE	1
+Phthalates	TRUE	1
+PFAS	TRUE	1
