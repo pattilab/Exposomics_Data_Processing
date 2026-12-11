@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--DigitalRune Docking Windows configuration file.-->
+<!--!!! AUTOMATICALLY GENERATED CONTENT. DO NOT MODIFY !!!-->
+<DockPanel FormatVersion="1.0" DockLeftPortion="0.25" DockRightPortion="0.376011560693642" DockTopPortion="0.25" DockBottomPortion="0.25" ActiveDocumentPane="3" ActivePane="0">
+  <Contents Count="106">
+    <Content ID="0" PersistString="pwiz.Skyline.Controls.SequenceTreeForm|0,1,2,3,4,5,6,7,8,9,10,11,12,13|320,320|0|FilesTreeShownOnce" AutoHidePortion="0.25" IsHidden="False" IsFloating="False" />
+    <Content ID="1" PersistString="pwiz.Skyline.Controls.FilesTree.FilesTreeForm|0|-1,|0" AutoHidePortion="0.25" IsHidden="False" IsFloating="False" />
+    <Content ID="2" PersistString="pwiz.Skyline.Controls.Graphs.GraphSummary|RTGraphController|replicate" AutoHidePortion="0.25" IsHidden="True" IsFloating="True" />
+    <Content ID="3" PersistString="pwiz.Skyline.Controls.Graphs.GraphSummary|RTGraphController|peptide" AutoHidePortion="0.25" IsHidden="True" IsFloating="True" />
+    <Content ID="4" PersistString="pwiz.Skyline.Controls.Graphs.GraphSummary|AreaGraphController|replicate" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="5" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_Exp_mix_end" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="6" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_UIC_0154_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="7" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|Exp_mix_start._start" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="8" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_Blank_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="9" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_UIC_0157_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="10" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_Blank_start" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="11" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CCH_0096_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="12" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CCH_0097_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="13" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CCH_0100_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="14" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CCH_0104_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="15" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CCH_0106_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="16" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CCH_0108_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="17" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CCH_0111_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="18" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CCH_0116_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="19" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CCH_0118_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="20" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CCH_0119_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="21" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CCH_0121_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="22" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CCH_0124_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="23" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CCH_0125_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="24" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CCH_0129_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="25" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CCH_0131_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="26" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CCH_0146_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="27" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CCH_0147_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="28" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CCH_0148_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="29" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CCH_0156_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="30" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CCH_0157_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="31" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CCH_0158_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="32" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CKD_0108_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="33" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CKD_0112_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="34" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CKD_0115_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="35" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CKD_0120_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="36" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CKD_0121_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="37" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CKD_0122_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="38" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CKD_0123_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="39" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CKD_0124_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="40" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CKD_0126_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="41" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_CKD_0127_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="42" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_EXP_0049_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="43" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_EXP_0050_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="44" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_EXP_0053_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="45" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_EXP_0054_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="46" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_EXP_0055_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="47" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_EXP_0056_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="48" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_EXP_0066_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="49" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_EXP_0076_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="50" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_EXP_0082_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="51" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_EXP_0084_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="52" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_EXP_0085_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="53" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_EXP_0086_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="54" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_EXP_0089_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="55" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_External_01" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="56" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_External_02" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="57" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_LEO_0009_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="58" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_LEO_0010_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="59" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_LEO_0013_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="60" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_LEO_0014_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="61" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_LEO_0016_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="62" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_LEO_0021_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="63" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_MOM_0064_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="64" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_MOM_0065_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="65" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_MOM_0073_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="66" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_MOM_0090_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="67" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_MOM_0094_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="68" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_MOM_0097_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="69" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_MOM_0104_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="70" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_MOM_5005_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="71" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_MOM_5010_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="72" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_MOM_5017_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="73" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_MOM_5021_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="74" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_MOM_5024_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="75" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_MOM_5029_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="76" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_MOM_5037_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="77" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_NIST_SRM1950_01" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="78" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_NIST_SRM1950_02" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="79" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_qc_00" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="80" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_qc_000" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="81" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_qc_0000" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="82" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_QC_01" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="83" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_QC_02" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="84" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_QC_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="85" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_QC_04" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="86" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_qc_start" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="87" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_UIC_0100_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="88" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_UIC_0104_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="89" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_UIC_0105_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="90" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_UIC_0110_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="91" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_UIC_0113_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="92" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_UIC_0114_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="93" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_UIC_0115_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="94" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_UIC_0119_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="95" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_UIC_0121_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="96" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_UIC_0125_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="97" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_UIC_0127_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="98" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_UIC_0128_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="99" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_UIC_0129_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="100" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_UIC_0130_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="101" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_UIC_0131_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="102" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_UIC_0136_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="103" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_UIC_0146_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="104" PersistString="pwiz.Skyline.Controls.Graphs.GraphChromatogram|B7_pE_UIC_0148_P_03" AutoHidePortion="0.25" IsHidden="True" IsFloating="False" />
+    <Content ID="105" PersistString="pwiz.Skyline.Controls.Graphs.GraphFullScan" AutoHidePortion="0.25" IsHidden="True" IsFloating="True" />
+  </Contents>
+  <Panes Count="6">
+    <Pane ID="0" DockState="DockLeft" ActiveContent="0">
+      <Contents Count="2">
+        <Content ID="0" RefID="0" />
+        <Content ID="1" RefID="1" />
+      </Contents>
+    </Pane>
+    <Pane ID="1" DockState="Floating" ActiveContent="-1">
+      <Contents Count="2">
+        <Content ID="0" RefID="2" />
+        <Content ID="1" RefID="3" />
+      </Contents>
+    </Pane>
+    <Pane ID="2" DockState="Floating" ActiveContent="-1">
+      <Contents Count="1">
+        <Content ID="0" RefID="4" />
+      </Contents>
+    </Pane>
+    <Pane ID="3" DockState="Document" ActiveContent="-1">
+      <Contents Count="100">
+        <Content ID="0" RefID="5" />
+        <Content ID="1" RefID="6" />
+        <Content ID="2" RefID="7" />
+        <Content ID="3" RefID="8" />
+        <Content ID="4" RefID="9" />
+        <Content ID="5" RefID="10" />
+        <Content ID="6" RefID="11" />
+        <Content ID="7" RefID="12" />
+        <Content ID="8" RefID="13" />
+        <Content ID="9" RefID="14" />
+        <Content ID="10" RefID="15" />
+        <Content ID="11" RefID="16" />
+        <Content ID="12" RefID="17" />
+        <Content ID="13" RefID="18" />
+        <Content ID="14" RefID="19" />
+        <Content ID="15" RefID="20" />
+        <Content ID="16" RefID="21" />
+        <Content ID="17" RefID="22" />
+        <Content ID="18" RefID="23" />
+        <Content ID="19" RefID="24" />
+        <Content ID="20" RefID="25" />
+        <Content ID="21" RefID="26" />
+        <Content ID="22" RefID="27" />
+        <Content ID="23" RefID="28" />
+        <Content ID="24" RefID="29" />
+        <Content ID="25" RefID="30" />
+        <Content ID="26" RefID="31" />
+        <Content ID="27" RefID="32" />
+        <Content ID="28" RefID="33" />
+        <Content ID="29" RefID="34" />
+        <Content ID="30" RefID="35" />
+        <Content ID="31" RefID="36" />
+        <Content ID="32" RefID="37" />
+        <Content ID="33" RefID="38" />
+        <Content ID="34" RefID="39" />
+        <Content ID="35" RefID="40" />
+        <Content ID="36" RefID="41" />
+        <Content ID="37" RefID="42" />
+        <Content ID="38" RefID="43" />
+        <Content ID="39" RefID="44" />
+        <Content ID="40" RefID="45" />
+        <Content ID="41" RefID="46" />
+        <Content ID="42" RefID="47" />
+        <Content ID="43" RefID="48" />
+        <Content ID="44" RefID="49" />
+        <Content ID="45" RefID="50" />
+        <Content ID="46" RefID="51" />
+        <Content ID="47" RefID="52" />
+        <Content ID="48" RefID="53" />
+        <Content ID="49" RefID="54" />
+        <Content ID="50" RefID="55" />
+        <Content ID="51" RefID="56" />
+        <Content ID="52" RefID="57" />
+        <Content ID="53" RefID="58" />
+        <Content ID="54" RefID="59" />
+        <Content ID="55" RefID="60" />
+        <Content ID="56" RefID="61" />
+        <Content ID="57" RefID="62" />
+        <Content ID="58" RefID="63" />
+        <Content ID="59" RefID="64" />
+        <Content ID="60" RefID="65" />
+        <Content ID="61" RefID="66" />
+        <Content ID="62" RefID="67" />
+        <Content ID="63" RefID="68" />
+        <Content ID="64" RefID="69" />
+        <Content ID="65" RefID="70" />
+        <Content ID="66" RefID="71" />
+        <Content ID="67" RefID="72" />
+        <Content ID="68" RefID="73" />
+        <Content ID="69" RefID="74" />
+        <Content ID="70" RefID="75" />
+        <Content ID="71" RefID="76" />
+        <Content ID="72" RefID="77" />
+        <Content ID="73" RefID="78" />
+        <Content ID="74" RefID="79" />
+        <Content ID="75" RefID="80" />
+        <Content ID="76" RefID="81" />
+        <Content ID="77" RefID="82" />
+        <Content ID="78" RefID="83" />
+        <Content ID="79" RefID="84" />
+        <Content ID="80" RefID="85" />
+        <Content ID="81" RefID="86" />
+        <Content ID="82" RefID="87" />
+        <Content ID="83" RefID="88" />
+        <Content ID="84" RefID="89" />
+        <Content ID="85" RefID="90" />
+        <Content ID="86" RefID="91" />
+        <Content ID="87" RefID="92" />
+        <Content ID="88" RefID="93" />
+        <Content ID="89" RefID="94" />
+        <Content ID="90" RefID="95" />
+        <Content ID="91" RefID="96" />
+        <Content ID="92" RefID="97" />
+        <Content ID="93" RefID="98" />
+        <Content ID="94" RefID="99" />
+        <Content ID="95" RefID="100" />
+        <Content ID="96" RefID="101" />
+        <Content ID="97" RefID="102" />
+        <Content ID="98" RefID="103" />
+        <Content ID="99" RefID="104" />
+      </Contents>
+    </Pane>
+    <Pane ID="4" DockState="Floating" ActiveContent="-1">
+      <Contents Count="1">
+        <Content ID="0" RefID="105" />
+      </Contents>
+    </Pane>
+    <Pane ID="5" DockState="DockRight" ActiveContent="-1">
+      <Contents Count="1">
+        <Content ID="0" RefID="4" />
+      </Contents>
+    </Pane>
+  </Panes>
+  <DockZones>
+    <DockZone ID="0" DockState="Document" ZOrderIndex="1">
+      <NestedPanes Count="1">
+        <Pane ID="0" RefID="3" PrevPane="-1" Alignment="Right" Proportion="0.5" />
+      </NestedPanes>
+    </DockZone>
+    <DockZone ID="1" DockState="DockLeft" ZOrderIndex="3">
+      <NestedPanes Count="1">
+        <Pane ID="0" RefID="0" PrevPane="-1" Alignment="Bottom" Proportion="0.5" />
+      </NestedPanes>
+    </DockZone>
+    <DockZone ID="2" DockState="DockRight" ZOrderIndex="2">
+      <NestedPanes Count="1">
+        <Pane ID="0" RefID="5" PrevPane="-1" Alignment="Left" Proportion="0.5" />
+      </NestedPanes>
+    </DockZone>
+    <DockZone ID="3" DockState="DockTop" ZOrderIndex="4">
+      <NestedPanes Count="0" />
+    </DockZone>
+    <DockZone ID="4" DockState="DockBottom" ZOrderIndex="5">
+      <NestedPanes Count="0" />
+    </DockZone>
+  </DockZones>
+  <FloatingWindows Count="3">
+    <FloatingWindow ID="0" Bounds="358, 288, 705, 440" ZOrderIndex="0">
+      <NestedPanes Count="1">
+        <Pane ID="0" RefID="1" PrevPane="-1" Alignment="Right" Proportion="0.5" />
+      </NestedPanes>
+    </FloatingWindow>
+    <FloatingWindow ID="1" Bounds="411, 390, 705, 440" ZOrderIndex="1">
+      <NestedPanes Count="1">
+        <Pane ID="0" RefID="4" PrevPane="-1" Alignment="Right" Proportion="0.5" />
+      </NestedPanes>
+    </FloatingWindow>
+    <FloatingWindow ID="2" Bounds="1023, 14, 705, 1021" ZOrderIndex="2">
+      <NestedPanes Count="1">
+        <Pane ID="0" RefID="2" PrevPane="-1" Alignment="Right" Proportion="0.5" />
+      </NestedPanes>
+    </FloatingWindow>
+  </FloatingWindows>
+</DockPanel>
