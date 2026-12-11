@@ -49,7 +49,7 @@ Five libraries were searched. The first is a text library of *m/z* and retention
 
 | Library | Type | MS1 | MS2 | RT tol. | RT score | RT filter | Amp. rel. | Mass range | Dot/Wtd/Rev | Match % | Min |
 |---------|------|-----|-----|---------|----------|-----------|-----------|------------|-------------|--------|-----|
-| In-house text library of *m/z* + RT from authentic standards (labeled PFAS internal standards, N-alkyl-pyridinium RT indexing standards, and the suspect screening list) | Text | 0.005 Da | N/A | 0.5 min | on | off | N/A | N/A | N/A | N/A | N/A |
+| In-house text library of *m/z* + RT from authentic standards | Text | 0.005 Da | N/A | 0.5 min | on | off | N/A | N/A | N/A | N/A | N/A |
 | In-house MS/MS spectral library acquired from standards | MSP | 0.005 Da | 0.025 Da | 100 min | off | off | 1% | 40–1000 Da | 800/800/800 | 25% | 3 |
 | Public MS-DIAL MSP library | MSP | 0.005 Da | 0.025 Da | 100 min | off | off | 1% | 40–1700 Da | 800/800/800 | 25% | 3 |
 | MSnLib Public Library | MSP | 0.005 Da | 0.025 Da | 100 min | off | off | 1% | 40–1700 Da | 800/800/800 | 25% | 3 |
